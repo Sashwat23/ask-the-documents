@@ -1,0 +1,58 @@
+[
+  {
+    "id": "x1",
+    "question": "Can I pay the courier in cash when the parcel arrives?",
+    "answerable": true,
+    "expected_answer": "No.",
+    "source_document": "he_02_payments.md"
+  },
+  {
+    "id": "x2",
+    "question": "כמה זמן תקף כרטיס מתנה?",
+    "answerable": true,
+    "expected_answer": "5 years.",
+    "source_document": "he_02_payments.md"
+  },
+  {
+    "id": "x3",
+    "question": "כמה עולה משלוח אקספרס?",
+    "answerable": true,
+    "expected_answer": "49 NIS.",
+    "source_document": "en_02_shipping_policy.md"
+  },
+  {
+    "id": "x4",
+    "question": "How long do I have to report a parcel that arrived damaged?",
+    "answerable": true,
+    "expected_answer": "48 hours.",
+    "source_document": "en_02_shipping_policy.md"
+  },
+  {
+    "id": "x5",
+    "question": "Do Summit Club members get a discount on the first aid course?",
+    "answerable": true,
+    "expected_answer": "No.",
+    "source_document": "he_06_workshops_and_hikes.md"
+  },
+  {
+    "id": "x6",
+    "question": "Is there parking at the Tel Aviv branch?",
+    "answerable": true,
+    "expected_answer": "No private parking.",
+    "source_document": "he_01_branches_and_pickup.md"
+  },
+  {
+    "id": "x7",
+    "question": "How much does the Ridgeline Aravah 4 tent weigh?",
+    "answerable": false,
+    "expected_answer": "Not in the documents.",
+    "source_document": null
+  },
+  {
+    "id": "x8",
+    "question": "מה מספר הטלפון של סניף תל אביב?",
+    "answerable": false,
+    "expected_answer": "Not in the documents.",
+    "source_document": null
+  }
+]
