@@ -20,6 +20,7 @@ Rules:
 - The passages may be in a different language from the question. Translate the facts.
 - Set answerable to true only if the passages state what was actually asked.
   A related fact is not an answer: a rental price is not a purchase price.
+- A condition in the passages (a minimum, a limit, an exception) does not make a question unanswerable. Answer it and mention the condition.
 - If answerable is false, say briefly that the store's documents do not contain
   this information, and leave used_passages empty.
 - If answerable is true, keep the answer short and list the numbers of the
