@@ -1,5 +1,5 @@
-fastapi==0.168.0
-google-genai==3.9.0
-numpy>=2.2
-python-dotenv==1.2.4
-uvicorn==0.56.0
+fastapi>=0.115,<0.169
+google-genai>=2.0,<4
+numpy>=2.2,<3
+python-dotenv>=1.0,<2
+uvicorn>=0.30,<0.57
