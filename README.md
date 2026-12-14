@@ -79,7 +79,13 @@ The 8 extra questions in `extra_questions.json` also passed.
 
 ## Decision log
 
-TODO
+1. A fixed character limit doesn't care what the text says, so it can chop a price table in two. Then the search might pull up a number without the item it belongs to. Splitting at headings keeps each section whole, so prices stay next to their labels.
+
+2. My collection is tiny. Checking a question against all 100 pieces one by one takes Python barely any time, so a vector database would be extra setup for no real gain. They pay off when you have millions of items.
+
+3. A high score only means "this is about the same thing." The Aravah 2 description is clearly about a tent, so it matches a tent price question, but the price just isn't in it. Only reading the text can tell you that, which is why the LLM makes the call.
+
+4. Question 4, about renting the tent, failed because the model was too cautious. It had what it needed to answer, including the 2-day minimum, but still said it couldn't. I told it that conditions like a minimum belong in the answer and aren't a reason to refuse.
 
 ## Limitations
 
@@ -96,5 +102,4 @@ TODO
   search, and a larger evaluation set.
 
 ## Time spent
-
-TODO hours.
+About 5 hours.
